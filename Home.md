@@ -1,11 +1,13 @@
-Welcome to the Melodius_Space wiki!
+Welcome to the Melodious_Spaec wiki!
 
-Overview of gameplay
-Brief introduction on Space Invaders
+## **Overview of Gameplay**
+
+**Brief introduction on Space Invaders**
 
 Space invaders is a classic arcade game. Within the shooter genre, Space Invaders was the first fixed shooter and set the template for the shoot 'em up genre. The goal is to defeat wave after wave of descending aliens with a horizontally moving laser to earn as many points as possible.
 
-List of asset needed
+## **List of asset needed**
+
 1)Sounds effects for the game
 
 2)Background music for the game
@@ -14,24 +16,25 @@ List of asset needed
 
 4)Sound for winning the game.
 
-How to play
-Press S to start.
-Move left or right with the arrow keys.
-Fire at the invaders to score using the space bar.
-Destroy all invaders to clear a round
-Extensions
-Game Logic
+## **How to play**
 
-Provide power ups
-Create an easy mode
-Create a display highscore
-Create a boss stage
-Increased firing rate
-Create environmental obstacles
-Create levels
-Create a menu
-UI improvement
+1. Press S to start.
+2. Move left or right with the arrow keys.
+3. Fire at the invaders to score using the space bar.
+4. Destroy all invaders to clear a round 
 
-Improve images of space invaders and player spaceship
-Improve background images
-Improve sound design
+## **Extensions**
+**Game Logic**
+1. Provide power ups
+2. Create an easy mode
+3. Create a display highscore
+4. Create a boss stage
+5. Increased firing rate
+6. Create environmental obstacles
+7. Create levels
+8. Create a menu
+
+**UI improvement**
+1. Improve images of space invaders and player spaceship
+2. Improve background images
+3. Improve sound design
