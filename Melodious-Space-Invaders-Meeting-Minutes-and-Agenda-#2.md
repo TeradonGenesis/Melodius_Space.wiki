@@ -73,11 +73,9 @@ End Time: [3:30 p.m.]
 
 * 15-5-19 LL should create an easy mode to set several difficulty for the game
 
-* 15-5-19 LL should create a high score page to display a leader board for the game
+* 15-5-19 MC should create a high score page to display a leader board for the game
 
-* 15-5-19 LL should increase the firing rate by having 3 different rates, normal (2 shots), medium (4 shots) and fast (6 shots)
-
-* 15-5-19 MC should create a boss stage after every 3 waves to provide a new challenge
+* 15-5-19 LL should create a boss stage after every 3 waves to provide a new challenge
 
 * 15-5-19 MC should create environmental obstacles to increase the challenge for the players
 
