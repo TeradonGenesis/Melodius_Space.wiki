@@ -2,13 +2,13 @@
 
 Date/Location: 16-May-2019 at 2:00PM in A302
 
-## Sprint Review 
+## Sprint 1 Review 
 
 * LL implemented the increased firing rate in the first week
 * LL implemented the first level of the game in the second week
 * MC implemented the health bar for the enemy in the second week
 
-## Sprint Retrospective 
+## Sprint 1 Retrospective 
 
 * Everyone attended scrum meetings
 * Space shooters game looks better with Unity engine
