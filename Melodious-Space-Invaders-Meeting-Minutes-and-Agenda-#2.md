@@ -6,11 +6,9 @@ Date/Location: 9-May-2019 at 2:00PM in A302
 
 * Last week was about learning how the code works and the logic behind it
 * Last week was about adding the extensions and documenting the code
-* This week we will do a sprint review of our product and process and also continue adding in any extensions or game bugs that are not done yet
 * This week the team will implement continuous integration to aid with their project
 * Everyone should have used toggl.com to track their time last
 week. Also track time on tasks this week with Toggl.
-* Tutor must be added to GitHub, Trello and Toggl.
 * Slack will be used to show the changes in the Trello board
 during the sprint of activity
 * The Programming Help Desk ATC620 is *still* available to help us
