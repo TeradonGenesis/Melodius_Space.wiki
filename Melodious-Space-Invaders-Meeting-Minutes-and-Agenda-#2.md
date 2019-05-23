@@ -2,15 +2,6 @@
 
 Date/Location: 9-May-2019 at 2:00PM in A302
 
-## Sprint Review 
-
-* LL implemented the increased firing rate
-## Sprint Retrospective 
-
-* Everyone attended scrum meetings
-* Space shooters game looks better with Unity engine.
-* It is the last few weeks of the semester so everyone had assignments which causes a tense atmosphere and jeopardize communication a bit.
-
 ## Information Updates/Reminders
 
 * Last week was about learning how the code works and the logic behind it
