@@ -1,6 +1,6 @@
 # Meeting Agenda
 
-Date/Location: 9-May-2019 at 2:00PM in A302
+Date/Location: 16-May-2019 at 2:00PM in A302
 
 ## Sprint Review 
 
@@ -21,11 +21,41 @@ Date/Location: 9-May-2019 at 2:00PM in A302
 * Last week we were implementing new levels and adding scripts to create more function for the game
 * This week we will carry out a sprint review of and sprint retrospective for sprint 1
 * This week the team will continue to use Jenkins for our CI purposes
-* Everyone should have used toggl.com to track their time last
-week. Also track time on tasks this week with Toggl.
-* Tutor must be added to GitHub, Trello and Toggl.
-* Slack will be used to show the changes in the Trello board
-during the sprint of activity
-* The Programming Help Desk ATC620 is *still* available to help us
-with programming for this unit.
+* Remember to log the time you spent on the code in Toggl
+* Remember to keep track of your work in Trello
+* Use slack for our scrum questions
+* Ask the Programming Help Desk ATC620 in case we need any programming help
 
+## Decisions Needed
+
+* Adding in new levels and add extension in terms of giving the game more functionality
+* Improve on the difficulty of the game by making more complex patterns
+* Better improve our CI 
+
+# General Items
+* The trello board needs to be updated with new extensions and add in Sprint 2 
+* The new Sprint backlog needs to be pre-selected ready for discussion and approval with the project owner. (Today)
+* After Sprint 2 starts, hold a daily scrum meeting as usual. 
+* New extensions will be implemented within sprint 2.
+
+# Meeting Minutes
+Date/Location: 16/5/19 at Swinburne University of Technology in A302
+
+Attendees: Marc Chai, Lim Jia Lok
+
+Start Time: [2:00 p.m.]
+
+End Time: [3:30 p.m.]
+
+## Decisions
+
+* LL  will fix the hitbox of the player
+* LL will design and create the 2nd level
+* MC will create movements script for the enemies
+
+
+## Actions
+
+* 16-5-19 LL should fix the hitbox so that the player sprite size properly reflects the actual hitbox.
+* 16-5-19 LL should design and create the 2nd level based on the theme of Anger with erratic enemy movements and wavy bullet patterns. It will be named Sea of Rage.
+* 16-5-19 MC will create movement script for the enemies so the difficulty can be increased and more variety in enemy waves
