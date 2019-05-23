@@ -37,7 +37,7 @@ discussion and approval with the project owner. (Today)
 * New extensions will need to be implemented
 
 # Meeting Minutes
-Date/Location: 2/5/19 at Swinburne University of Technology in A302
+Date/Location: 9/5/19 at Swinburne University of Technology in A302
 
 Attendees: Marc Chai, Lim Jia Lok
 
