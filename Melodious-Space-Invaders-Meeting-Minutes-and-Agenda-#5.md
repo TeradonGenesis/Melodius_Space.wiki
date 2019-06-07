@@ -2,6 +2,28 @@
 
 Date/Location: 28-May-2019 at 12:30PM in A302
 
+## Sprint 1 Review 
+
+* LL implemented 2nd level in the first week
+* LL implemented 3rd level of the game in the second week
+* LL improved the sound design of the game in the second week
+* LL created instruction page of the game in the second week
+* LL improved the user interface of the game in the second week
+* MC implemented enemy movement in the first week
+* MC implemented ending game controller in the second week
+* MC created level selection menu in the second week
+* MC created main menu in the second week
+* MC fixed the score problem in the second week
+* MC implemented pause function and menu in the second week
+
+## Sprint 1 Retrospective 
+
+* Everyone attended scrum meetings
+* Space shooters game looks better with Unity engine
+* It is the last few weeks of the semester so everyone had assignments which causes a tense atmosphere and jeopardize communication a bit.
+* There was difficulty in writing scripts for the unity game file as we are unfamiliar with unity itself
+* There was trouble in setting up Jenkins as the webhook doesnt work at times.
+
 ## Information Updates/Reminders
 
 * Last week we were implementing the third level and various scripts for menu options and end game controller
