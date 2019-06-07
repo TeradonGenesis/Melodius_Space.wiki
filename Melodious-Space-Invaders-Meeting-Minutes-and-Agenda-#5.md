@@ -2,7 +2,7 @@
 
 Date/Location: 28-May-2019 at 12:30PM in A302
 
-## Sprint 1 Review 
+## Sprint 2 Review 
 
 * LL implemented 2nd level in the first week
 * LL implemented 3rd level of the game in the second week
@@ -16,13 +16,13 @@ Date/Location: 28-May-2019 at 12:30PM in A302
 * MC fixed the score problem in the second week
 * MC implemented pause function and menu in the second week
 
-## Sprint 1 Retrospective 
+## Sprint 2 Retrospective 
 
-* Everyone attended scrum meetings
-* Space shooters game looks better with Unity engine
-* It is the last few weeks of the semester so everyone had assignments which causes a tense atmosphere and jeopardize communication a bit.
-* There was difficulty in writing scripts for the unity game file as we are unfamiliar with unity itself
-* There was trouble in setting up Jenkins as the webhook doesnt work at times.
+* All members attended scrum meetings
+* The important features are implemented on time and work as expected
+* As there are few weeks left in the semester, we have a lot of assignments to complete and cause a bloat of features to only be implemented at the 2nd week of sprint.
+* As mentioned above, this caused stress among the members and we had to crunch to complete them in time
+* Some assets such as cut scenes are never used eventhough the cut scenes are already created beforehand
 
 ## Information Updates/Reminders
 
