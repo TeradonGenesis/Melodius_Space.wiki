@@ -23,6 +23,7 @@ Date/Location: 28-May-2019 at 12:30PM in A302
 * As there are few weeks left in the semester, we have a lot of assignments to complete and cause a bloat of features to only be implemented at the 2nd week of sprint.
 * As mentioned above, this caused stress among the members and we had to crunch to complete them in time
 * Some assets such as cut scenes are never used eventhough the cut scenes are already created beforehand
+* Some implementations have to be cut from release due to time constraints
 
 ## Information Updates/Reminders
 
